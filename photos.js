@@ -1,0 +1,30 @@
+/* Every picture, oldest first (from each file's created date).
+   Change any caption here: just edit the words between the quotes. */
+const PHOTOS = [
+  { id: "01", date: "2026-02-27", w: 1200, h: 1600, caption: "the cutest couple in traditions" },
+  { id: "02", date: "2026-03-07", w: 1700, h: 956,  caption: "a whole crowd, and only one you", pos: "40% 50%" },
+  { id: "03", date: "2026-03-22", w: 762,  h: 1700, caption: "boop. a little too close, sir", pos: "50% 55%" },
+  { id: "04", date: "2026-04-07", w: 762,  h: 1700, caption: "video call goblin (mine)", pos: "50% 62%" },
+  { id: "05", date: "2026-04-08", w: 1200, h: 1600, caption: "a cutie throwing a tantrum" },
+  { id: "06", date: "2026-05-28", w: 956,  h: 1700, caption: "glowing, obviously", pos: "50% 60%" },
+  { id: "07", date: "2026-06-25", w: 1276, h: 1700, caption: "the glasses move. it worked" },
+  { id: "08", date: "2026-06-28", w: 1276, h: 1700, caption: "nom nom nom" },
+  { id: "09", date: "2026-07-02", w: 1700, h: 956,  caption: "press play for us being us", video: true, pos: "60% 50%" },
+  { id: "10", date: "2026-07-11", w: 780,  h: 1700, caption: "still cute from this angle", pos: "50% 82%" },
+  { id: "11", date: "2026-07-18", w: 956,  h: 1700, caption: "hi, you live in my laptop now", pos: "50% 8%" },
+  { id: "12", date: "2026-07-19", w: 1276, h: 1700, caption: "my personal bodyguard" },
+  { id: "13", date: "2026-07-22", w: 1276, h: 1700, caption: "main character, comfy seat" },
+  { id: "14", date: "2026-07-29", w: 1700, h: 1276, caption: "my favorite smile" },
+  { id: "15", date: "2026-07-29", w: 1700, h: 1276, caption: "two very normal people" },
+  { id: "16", date: "2026-08-03", w: 1134, h: 1700, caption: "ooooooh" },
+  { id: "17", date: "2026-08-14", w: 1276, h: 1700, caption: "best place in any lift: next to you" },
+  { id: "18", date: "2026-08-26", w: 956,  h: 1700, caption: "flower boy", pos: "50% 88%" },
+  { id: "19", date: "2026-09-12", w: 1276, h: 1700, caption: "this smile. this one right here" },
+  { id: "20", date: "2026-09-13", w: 780,  h: 1700, caption: "such a cutie man", pos: "50% 88%" },
+  { id: "21", date: "2026-09-22", w: 1276, h: 1700, caption: "camera couldn't handle your handsomeness" },
+  { id: "22", date: "2026-10-10", w: 1276, h: 1700, caption: "purple looks so good on you" },
+  { id: "23", date: "2026-10-14", w: 956,  h: 1700, caption: "too cool for me", pos: "50% 25%" },
+  { id: "24", date: "2026-10-30", w: 1276, h: 1700, caption: "you made a new friend" },
+  { id: "25", date: "2026-11-05", w: 1276, h: 1700, caption: "how you'd eat DOOM's ass" },
+  { id: "26", date: "2026-12-24", w: 1276, h: 1700, caption: "zoomed in on my favourite view" }
+];
